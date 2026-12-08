@@ -185,7 +185,7 @@
 
       <!-- 3-Second Loading Line -->
       <div class="w-48 h-[2px] bg-earth-800 rounded-full overflow-hidden">
-        <div id="splashProgress" class="h-full bg-gradient-to-r from-brass-500 via-terracotta-500 to-brass-400 w-0 transition-all duration-[3000ms] ease-out"></div>
+        <div id="splashProgress" class="h-full bg-gradient-to-r from-brass-500 via-terracotta-500 to-brass-400 w-0 transition-all duration-[1000ms] ease-out"></div>
       </div>
 
       <button onclick="dismissSplashScreen()" class="mt-6 text-[11px] tracking-wider uppercase text-earth-600 hover:text-earth-300 transition flex items-center gap-1.5 group">
@@ -1740,7 +1740,7 @@
       // Automatically dissolve after exactly 3000ms
       setTimeout(() => {
         dismissSplashScreen();
-      }, 3000);
+      }, 1000);
     }
 
     function dismissSplashScreen() {
